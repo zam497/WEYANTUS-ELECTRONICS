@@ -1,7 +1,7 @@
 import "./App.css";
 import { Routes, Route } from "react-router-dom"; // Add this line
 import Home from "./pages/Home";
-import Products from "./pages/products";   // Add this
+import Products from "./pages/Products_API";   // Add this
 import Contact from "./pages/contact";           // Add this
 import Navbar from "./components/Navbar";
 
